@@ -29,3 +29,10 @@ Learn, build, test, debug and improve.
 ## Goal
 Become capable of developing and
 maintaining real-world web applications.
+
+## Git Learning
+
+- Learning Git fundamentals
+- Understanding commits
+- Understanding version history
+- Practising GitHub collaboration
